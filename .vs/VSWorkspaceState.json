@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\.github",
+    "\\.github\\workflows",
+    "\\ToDoAPI",
+    "\\ToDoUI"
+  ],
+  "SelectedNode": "\\ToDoAPI\\Migrations",
+  "PreviewInSolutionExplorer": false
+}

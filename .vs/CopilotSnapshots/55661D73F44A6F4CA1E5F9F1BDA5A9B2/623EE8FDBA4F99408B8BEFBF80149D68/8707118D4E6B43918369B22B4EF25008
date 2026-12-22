@@ -1,0 +1,21 @@
+﻿# To-Do-App
+
+Simple To Do Application with a basic CRUD and some other funtionalities. 
+
+### Development
+
+--- 
+
+The application was made using Angular, Bootstrap and SASS as Frontend, .NET as Backend and using MS SQL as Database to store the tasks. The frontend connects with the backend through ToDoService. This service sends a request to the server and the server replies with a response. The toastr service shows the state of the request, if an error has ocurred then you'll see a little red box indicating that something went wrong.
+
+### Functionality
+
+---
+
+It's so simple, there are 2 tables; the left table shows the current tasks list, giving you the options to read the data, modify a single task, delete a single task or check it done (still in development 'cause when you refresh the page will be unchecked). In the right side you have the Add/Edit table, where you have to put the data and this has to be valid, or either it won't add the task.
+
+
+<br>
+
+
+---

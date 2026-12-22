@@ -1,35 +1,72 @@
-# To-Do-App
+# To-Do App
 
-Simple To Do Application with a basic CRUD and some other funtionalities. 
+A simple To-Do application that provides basic CRUD functionalities along with additional features for task management.
+
+### Table of Contents
+
+- [Development](#development)
+- [Functionality](#functionality)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Contributing](#contributing)
+- [License](#license)
 
 ### Development
 
---- 
+---
 
-The application was made using Angular, Bootstrap and SASS as Frontend, .NET as Backend and using MS SQL as Database to store the tasks. The frontend connects with the backend through ToDoService. This service sends a request to the server and the server replies with a response. The toastr service shows the state of the request, if an error has ocurred then you'll see a little red box indicating that something went wrong.
+The application is built using Angular, Bootstrap, and SASS for the frontend, while .NET serves as the backend framework. MS SQL is utilized as the database to store tasks. The frontend communicates with the backend through the `ToDoService`, which sends requests to the server and receives responses. The toastr service provides feedback on the state of these requests; if an error occurs, a red notification box will appear to indicate that something went wrong.
 
 ### Functionality
 
 ---
 
-It's so simple, there are 2 tables; the left table shows the current tasks list, giving you the options to read the data, modify a single task, delete a single task or check it done (still in development 'cause when you refresh the page will be unchecked). In the right side you have the Add/Edit table, where you have to put the data and this has to be valid, or either it won't add the task.
+The application features two main tables:
 
-![Screenshot 2022-08-24 160921](https://user-images.githubusercontent.com/93677342/186517330-91bdfdc4-9335-498d-a0e4-44c3b3e6d8fc.png)
+- **Current Tasks Table**: Located on the left side, this table displays the list of current tasks. Users can read the data, modify a single task, delete a task, or mark a task as done (note: the "done" status is still in development, as tasks will revert to unchecked upon page refresh).
+  
+- **Add/Edit Task Table**: On the right side, this table allows users to input task data. It is essential that the data entered is valid; otherwise, the task will not be added to the list.
 
-### Validations
-
-Before listing the validations I have to say that currently the component does not implement a validation in its forms, it will be added soon.
-
-- All inputs are required.
-- The title must be at least 3 characters and don't exceed more than 24 characters.
-- The description has no limitations so feel free to write all you want.
-- The data must be added in the format YYYY-MM-DD or it won't be valid.
-- Priority goes from 1 (the less importants) to 5 (the most importants).
-
-<br>
-
-![Screenshot 2022-08-24 161022](https://user-images.githubusercontent.com/93677342/186519850-825d3bdb-9982-49f6-9011-719937787b54.png)
+### Installation
 
 ---
 
-![Screenshot 2022-08-24 161157](https://user-images.githubusercontent.com/93677342/186519904-fb65635a-7ac5-4ffd-b05c-898320036dd2.png)
+To set up the project locally, follow these steps:
+
+1. Clone the repository:
+   git clone https://github.com/nubaid-asif/To-Do-App-ASP.net.git
+2. Navigate to the project directory:
+   cd to-do-app
+3. Install the necessary dependencies:
+   npm install
+4. Set up the backend by following the instructions in the backend directory.
+
+### Usage
+
+---
+
+To run the application, use the following command:
+ng serve
+Open your browser and navigate to `http://localhost:4200` to view the application in action.
+
+### Contributing
+
+---
+
+Contributions are welcome! If you would like to contribute to the project, please follow these steps:
+
+1. Fork the repository.
+2. Create a new branch (`git checkout -b feature/YourFeature`).
+3. Make your changes and commit them (`git commit -m 'Add some feature'`).
+4. Push to the branch (`git push origin feature/YourFeature`).
+5. Open a pull request.
+
+### License
+
+---
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+Feel free to reach out if you have any questions or need further assistance!
